@@ -50,3 +50,8 @@ modules.order
 Module.symvers
 Mkfile.old
 dkms.conf
+
+# Local build outputs (extensionless executables and local build dirs)
+/Hello
+/build/
+/bin/
